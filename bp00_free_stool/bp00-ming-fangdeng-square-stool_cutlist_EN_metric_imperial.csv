@@ -1,0 +1,6 @@
+﻿partNo,dwgCode,nameEn,nameZh,L_mm,W_mm,T_mm,L_in,W_in,T_in,naStock,qty,noteEn
+1,YD16-01,Floating Top / Seat Panel,面板,515.0,515.0,10.0,"20-1/4""","20-1/4""","3/8""",4/4 (resawn to finished),1,
+2,YD16-02,Transverse Batten (Chuandai),穿带,585.0,30.0,30.0,"23-1/16""","1-3/16""","1-3/16""",6/4,1,
+3,YD16-03,Seat Frame Rail (Mitred),面框,635.0,70.0,60.0,"25""","2-3/4""","2-3/8""",12/4,4,Use 1:1 CNC/pattern template in DWG
+4,YD16-04,Leg,腿,480.0,64.0,64.0,"18-7/8""","2-1/2""","2-1/2""",12/4,4,Use 1:1 CNC/pattern template in DWG
+5,YD16-05,Humpback Stretcher (Luoguocheng),罗锅枨,603.0,47.0,28.0,"23-3/4""","1-7/8""","1-1/8""",6/4,4,Use 1:1 CNC/pattern template in DWG

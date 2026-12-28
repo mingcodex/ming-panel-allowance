@@ -1,0 +1,20 @@
+{
+  "upload_type": "software",
+  "title": "ming-panel-allowance: Open-Source Floating-Panel Expansion Calculator & BP00 Ming Stool Reference",
+  "version": "2027.1.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "MingCodex Research Archive"
+    }
+  ],
+  "keywords": [
+    "open-source software",
+    "woodworking",
+    "Chinese furniture",
+    "Ming joinery",
+    "USDA FPL",
+    "Software Heritage"
+  ],
+  "description": "Zero-dependency Node.js CLI and ESM module computing seasonal cross-grain floating-panel expansion gaps for temperate hardwood substitutes used in Ming-style furniture, derived from public-domain USDA Forest Products Laboratory Table 4-3 data. Includes the free BP00 Fangdeng square stool CAD sample. Full 6-piece True-Imperial blueprints (F10) and 120-piece SketchUp/DWG library (F12) are available at https://mingcodex.com/blueprints."
+}

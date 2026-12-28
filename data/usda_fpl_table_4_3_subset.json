@@ -1,0 +1,35 @@
+{
+  "source": "USDA Forest Service Forest Products Laboratory, Wood Handbook (FPL-GTR-282, 2021), Chapter 4, Table 4-3",
+  "direct_browser_pdf_url": "https://research.fs.usda.gov/download/treesearch/62200.pdf",
+  "chapter_4_pdf_url": "https://research.fs.usda.gov/download/treesearch/62243.pdf",
+  "note": "Values are percent shrinkage from green (fiber saturation ~28-30% MC) to oven-dry (0% MC). Divide by 28 or 30 for approximate shrinkage factor per 1% MC change when computing floating-panel expansion gaps.",
+  "species": [
+    {
+      "common_name": "Black Walnut",
+      "latin_name": "Juglans nigra",
+      "radial_shrinkage_pct": 5.5,
+      "tangential_shrinkage_pct": 7.8,
+      "t_r_ratio": 1.42,
+      "cites_status": "None (legal domestic substitute)",
+      "notes": "Top North American Ming furniture substitute; stable T/R ratio."
+    },
+    {
+      "common_name": "Black Cherry",
+      "latin_name": "Prunus serotina",
+      "radial_shrinkage_pct": 3.7,
+      "tangential_shrinkage_pct": 7.1,
+      "t_r_ratio": 1.92,
+      "cites_status": "None (legal domestic substitute)",
+      "notes": "Low radial movement, darkens to warm amber-reddish brown over time."
+    },
+    {
+      "common_name": "White Oak",
+      "latin_name": "Quercus alba",
+      "radial_shrinkage_pct": 5.6,
+      "tangential_shrinkage_pct": 10.5,
+      "t_r_ratio": 1.88,
+      "cites_status": "None (legal domestic substitute)",
+      "notes": "High tangential movement; generous floating-panel groove clearance required for flat-sawn boards."
+    }
+  ]
+}

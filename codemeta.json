@@ -1,0 +1,20 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "ming-panel-allowance",
+  "version": "2027.1.0",
+  "datePublished": "2026-12-26",
+  "description": "Zero-dependency ESM library and CLI for Ming-style floating-panel wood expansion calculations using USDA FPL Table 4-3 shrinkage coefficients.",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "programmingLanguage": "JavaScript",
+  "runtimePlatform": "Node.js >= 18",
+  "codeRepository": "https://github.com/mingcodex/ming-panel-allowance",
+  "url": "https://mingcodex.com/tools/floating-panel-calculator",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "MingCodex Research Archive",
+      "url": "https://mingcodex.com"
+    }
+  ]
+}

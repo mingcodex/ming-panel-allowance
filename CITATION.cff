@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "ming-panel-allowance: Open-Source Floating-Panel Expansion Calculator & BP00 Ming Stool Reference"
+message: "If you use this reference subset or software, please cite it using the metadata below."
+type: software
+version: "2027.1.0"
+date-released: "2026-12-26"
+license: "MIT"
+authors:
+  - name: "MingCodex Research Archive"
+    email: "support@mingcodex.com"
+    website: "https://mingcodex.com"
+url: "https://mingcodex.com"
+repository-code: "https://github.com/mingcodex/ming-panel-allowance"
+abstract: "Zero-dependency Node.js calculator for Ming-style floating-panel expansion allowances based on public-domain USDA FPL Wood Handbook Table 4-3 data, accompanied by the free BP00 Fangdeng stool CAD sample."
+keywords:
+  - "woodworking"
+  - "Ming joinery"
+  - "software"
+  - "USDA FPL"
+  - "floating panel"

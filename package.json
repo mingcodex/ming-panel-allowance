@@ -1,0 +1,25 @@
+{
+  "name": "ming-panel-allowance",
+  "version": "2027.1.0",
+  "description": "Open-source CLI & library for estimating Ming-style floating-panel wood expansion gaps using public-domain USDA FPL Table 4-3 shrinkage data, bundled with the free BP00 Ming square stool sample.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ming-panel-allowance": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/panel-allowance.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "woodworking",
+    "ming-furniture",
+    "joinery",
+    "floating-panel",
+    "usda-fpl",
+    "true-imperial"
+  ],
+  "homepage": "https://mingcodex.com/tools/floating-panel-calculator"
+}
